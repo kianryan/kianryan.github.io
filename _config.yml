@@ -15,7 +15,7 @@ url: "https://www.kianryan.co.uk"
 # --- List of links in the navigation bar --- #
 
 navbar-links:
-  About Me: "https://about.me/kianryan/"
+  About Me: "about"
   Infocom: "infocom"
   Now: "now"
   Blog: "blog"
